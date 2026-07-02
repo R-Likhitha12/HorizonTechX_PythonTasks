@@ -1,0 +1,6 @@
+John: john123@gmail.com
+Alice: alice@yahoo.com
+Support: support@company.com
+Admin: admin@horizontechx.com
+Phone: 9876543210
+Website: www.example.com
